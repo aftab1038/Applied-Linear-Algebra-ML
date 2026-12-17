@@ -1,0 +1,4 @@
+Component,Eigenvalue,Explained Variance Ratio,Explained Variance (%),Cumulative Variance (%)
+PC1,4.732437,0.361988,36.198848,36.198848
+PC2,2.511081,0.192075,19.20749,55.406338
+PC3,1.454242,0.111236,11.123631,66.529969

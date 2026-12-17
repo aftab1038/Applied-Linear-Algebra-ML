@@ -1,0 +1,4 @@
+k,Connected,Connected Components,Algebraic Connectivity,Total Edges,Cut Edges,Group 0,Group 1,Accuracy (%),Eigenvalue Error,Residual,Iterations
+5,True,1,0.286688,471,20,64,66,96.153846,2.609024e-15,9.964541e-11,789
+10,True,1,0.961616,914,65,63,67,96.923077,8.104628e-15,9.657602e-11,537
+20,True,1,2.752253,1787,156,61,69,98.461538,6.217249e-15,9.639877e-11,284

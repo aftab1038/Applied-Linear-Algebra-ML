@@ -1,0 +1,4 @@
+Component,Manual Eigenvalue,Sklearn Eigenvalue,Manual Variance Ratio,Sklearn Variance Ratio,Absolute Cosine Similarity
+PC1,4.732437,4.732437,0.361988,0.361988,1.0
+PC2,2.511081,2.511081,0.192075,0.192075,1.0
+PC3,1.454242,1.454242,0.111236,0.111236,1.0
